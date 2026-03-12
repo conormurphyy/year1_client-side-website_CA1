@@ -1,0 +1,308 @@
+/* 12 oct */
+#whyh1
+{
+    position: absolute;
+    align-content: center;
+    width: 100%;
+    height: 100vh;
+    font-size:100px;
+    color: #fff;
+    margin-top:15px;
+}
+
+div#title
+{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background-image: url(../images/forest.jpg);
+    background-size: 100% 100vh;
+    background-repeat: no-repeat;
+}
+
+@keyframes title_animation
+{
+    0%
+    {
+        top:0px;
+        color: #fff;
+        font-size: 20px;
+    }
+    50%
+    {
+        top:10%;
+        color: #b9e2a7
+    }
+    100%
+    {
+        top: 0;
+        font-size: 40px;
+    }
+}
+
+h1#whyh1
+{
+    padding:0;
+    margin: 0;
+    padding-left: 25%;
+    width: 50%;
+    text-align: center;
+    animation-name: title_animation;
+    position: absolute;
+    animation-delay:3s;
+    animation-duration:5s;
+    animation-timing-function:linear;
+    animation-iteration-count: 3;
+    animation-play-state:running;
+    animation-fill-mode:both;
+    animation-direction:alternate;
+}
+
+
+div.content1
+{
+    z-index: 2;
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(#b9e2a7, #eaffe1);
+    position: relative;
+}
+
+div.content1:nth-of-type(odd)
+{
+    background-image: linear-gradient(#eaffe1, #b9e2a7);
+
+}
+
+
+
+.content1text
+{
+    width: 30%;
+    height: 40%;
+    z-index:4;
+    background-color: #a2c692;
+    position: absolute;
+    left: 20%;
+    top: 30%;
+    border-radius: 20px;
+}
+
+.content1text2
+{
+    width: 30%;
+    height: 40%;
+    z-index:3;
+    background-color: #a2c692;
+    position: absolute;
+    right: 20%;
+    top: 30%;
+    border-radius: 20px;
+}
+
+h2
+{
+    font-size: 90%;
+}
+
+p
+{
+    font-size: 70%;
+}
+/* 29 oct */
+div.content1text,
+div.content1text2
+{
+    border: #b9e2a7 solid medium;
+}
+
+.content1text h2,
+.content1text2 h2
+{
+    padding-top: 5%;
+}
+
+.content1img
+{
+    width: 40%;
+    height: 50%;
+    z-index:1;
+    position: absolute;
+    top: 25%;
+    right: 20%;
+    border-radius: 20px;
+    transition: ease-in-out 1.5s;
+}
+
+.content1img2
+{
+    width: 40%;
+    height: 50%;
+    z-index:1;
+    position: absolute;
+    top: 25%;
+    left: 20%;
+    transition: ease-in-out 1.5s;
+}
+
+.content1img img,
+.content1img2 img
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.content1text,
+.content1text2,
+.content1img img,
+.content1img2 img
+{
+    box-shadow: #2e3829 10px 10px 5px;
+}
+
+@media screen and (max-width: 812px)
+{
+    h2,
+    p
+    {
+        font-size:30%;
+    }
+    div.content2,
+    div.content2sub
+    {
+        font-size: 50%;
+        font-weight: lighter;
+    }
+    .content2head div.header
+    {
+        font-size: 40%;
+    }
+}
+
+.content1img:hover,
+.content1img2:hover
+{
+    z-index: 12;
+    transform: scale(1.15);
+    box-shadow: #2e3829 20px 20px 15px;
+}
+
+.content2
+{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.content2head .header
+{
+    position: absolute;
+    top: 0;
+    text-align: center;
+    z-index: 3;
+box-shadow: #2e3829 10px 10px 5px;
+    border: solid #b9e2a7 thick;
+    width: 30%;
+    height: 10%;
+    margin-left: 35%;
+    padding-top: 4%;
+    background-color: #a2c692;
+    font-weight: bold;
+    font-size: 2em;
+    border-radius: 20px;
+    
+}
+
+
+
+.content2head .headerimg2 img
+{
+    position: absolute;
+    top: 5%;
+    margin-left: 20%;
+    margin-right: 20%;
+    width: 60%;
+    height: auto;
+    border-radius: 20px;
+    z-index: 2;
+    box-shadow: #2e3829 10px 10px 5px;
+}
+
+.content2 .content2sub
+{
+position: absolute;
+    bottom: 17%;
+    text-align: center;
+    z-index: 3;
+box-shadow: #2e3829 10px 10px 5px;
+    border: solid #b9e2a7 thick;
+    width: 50%;
+    height: 15%;
+    margin-left: 25%;
+    
+    background-color: #a2c692;
+    font-weight: bold;
+    font-size: 1.4em;
+    border-radius: 20px;
+}
+
+.main1
+{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: #a2c692
+}
+
+.main1content
+{
+    width: 60%;
+    height: 30vh;
+    margin-left: 20%;
+    margin-right: 20%;
+    position: absolute;
+    
+    border: medium solid #b9e2a7;  /* edit 10 nov */
+}
+
+.main1content:nth-of-type(2)
+{
+    top: 33vh;  
+}
+
+.main1content:nth-of-type(3)
+{
+    top: 66vh;
+}
+
+.main1text
+{
+    background-color: #eaffe1;
+    position: absolute;
+    top:0;
+    left:0;
+    width: 50%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-size: 20px; /* edit 10 nov */
+}
+
+.main1 img
+{
+    position: absolute;
+    top:0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+}
+
+h3
+{
+    text-align: center;
+}
+/* competed 7 nov */
+
+

@@ -1,0 +1,298 @@
+
+*
+{
+    font-size: 22px;
+    padding: 0;
+    margin: 0;
+}
+
+body
+{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    padding: 0;
+    margin: 0;
+    padding-top: 5.5em;
+    background-color: #eaffe1; /*www.colors.artyclick.com*/
+    font-family: "Times New Roman", Times , serif;
+    font-size: 22px;
+}
+
+
+header,
+nav
+{
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    left: 0;
+}
+
+header
+{
+    top: 0px;
+    background-color: #eaffe1; /*www.colors.artyclick.com*/
+    height: 6.5em;
+    width: 100%;
+    border-bottom: thin black solid;
+}
+
+header img
+{
+    display: flex;
+    flex-flow: nowrap;
+    width: 8em;
+    height: 5.5em;
+    float: left;
+    margin-left: 22%;
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    left: 0;
+}
+
+/* nav bar*/
+nav
+{
+    z-index: 5;
+    position: sticky;
+    background-color: #b9e2a7; /* www.colors.artyclick.com */
+    border-bottom: #a2c692 thick solid;
+
+}
+
+nav ul
+{
+    display: flex;
+    flex-flow:nowrap;
+    justify-content: space-around; /*https://jsfiddle.net/ynemh3c2/ reference for the help with formatting*/
+    margin-left: 20%;
+    margin-right: 20%;
+    list-style-type: none;
+    padding: 0;
+    overflow: hidden;
+    margin-bottom: 1px;
+}
+
+li
+{
+    float: left;
+}
+
+.drop
+{
+    border-radius: 10px;
+}
+
+li a.drop
+{
+    display: inline-block;
+    justify-content:space-between;
+    color: #000;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+
+li a.drop:hover,
+.dropdownmain:hover .drop
+{
+    transition: 0.5s;
+    background-color: #a2c692; /* www.colors.artyclick.com */
+    color: #fff;
+}
+
+
+li.dropdownmain
+{
+    display: inline-block;
+}
+
+.dropdowndivs
+{
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 20px;
+    border: thin solid transparent;
+    border-top-left-radius: 0px;
+    overflow: hidden;
+}
+
+.dropdowndivs a
+{
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    background-color: #b9e2a7;
+    background-image: linear-gradient(#b9e2a7, #a2c692); /*https://awik.io/gradually-fill-link-background-color-with-css/*/
+    background-repeat: no-repeat;
+    transition: 2s;
+    background-size: 0 100%;
+}
+
+.dropdowndivs a:hover
+{
+    background-size: 100% 100%;
+    font-size: 25px;
+    color: #fff;
+}
+
+.dropdownmain:hover .dropdowndivs
+{
+    display: block;
+}
+/* nav bar ^ */
+
+
+
+
+p,
+h1,
+h2
+{
+    text-align: center;
+    position: relative;
+    line-break:auto;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+/* footer */
+ul#sitemaps,
+ul#address
+{
+    position: absolute;
+    bottom: 180px;
+    left: 400px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+ul#address
+{
+    position: absolute;
+    bottom: 165px;
+    left: 700px;
+}
+
+ul#address li#location:hover
+{
+    color:#9ff;
+}
+
+footer li
+{
+    list-style-type: none;
+}
+
+#sitemap
+{
+    font-size: 1.5em;
+    color: green;
+}
+
+footer a
+{
+    text-decoration: none;
+    color: #000;
+}
+
+
+footer
+{
+    bottom: 0%;
+    right: 0%;
+    background-color: #b9e2a7; /*www.colors.artyclick.com*/
+    width: 100%;
+    height: 400px;
+    position: relative;
+    display: flex;
+}
+
+@media screen and (max-width: 600px)
+{
+    #address
+    { 
+    visibility: hidden;
+    }
+    *
+    {
+        overflow-x: hidden;
+    }
+    nav
+    {
+        position: relative;
+        overflow: visible;
+    }
+}
+
+footer img
+{
+    position: absolute;
+    bottom: 200px;
+    left: 20px;
+}
+
+footer p
+{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 0px;
+    border-top: #000 solid thin;
+    padding: 1%;
+}
+
+footer a.footerabout:hover,
+#sitemaps li a:hover,
+#address li a:hover
+{
+    transition: 0.5s;
+    color:#fff;
+}
+/* ^ footer */
+
+
+@media screen and (max-width: 650px)
+{
+    overflow-x: hidden;
+}
+
+@media screen and (max-width: 650px)
+{
+    nav ul
+    {
+        flex-direction: column;
+        left: 0;
+    }
+    top
+    {
+        visibility: hidden;
+    }
+    
+    
+}
+
+img:hover
+{
+    transform: scale(1.05)
+}
+
+img
+{
+    transition: 1s;
+}
+
+
+
+
+

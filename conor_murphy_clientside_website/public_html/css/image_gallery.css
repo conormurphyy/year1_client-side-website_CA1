@@ -1,0 +1,62 @@
+/* started 6 nov, completed 10 nov */
+*
+{
+    box-sizing: border-box;
+}
+main 
+{
+    background-color: #2e3829;
+}
+
+#imagegallery /* https://unsplash.com/s/photos/recycle */
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 5%;
+    
+}
+
+#imagegallery img
+{
+    
+    border-radius: 20px;
+    flex:24%;
+    transition: 0.7s ease-in-out;
+    box-shadow: #111 5px 5px 5px;
+    
+    
+}
+#imagegallery img:hover
+{
+    transform: scale(1.05);
+    box-shadow: #111 8px 8px 8px;
+}
+@media screen and (max-width:550px)
+{
+    #imagegallery img
+    {
+        flex: 49%;
+     
+    }
+}
+
+@media screen and (max-width:300px)
+{
+    #imagegalllery img
+    {
+        align-items: center;
+        flex: 33%;
+      
+    }
+}
+
+*
+{
+    overflow-x: hidden;
+}
+
+nav
+{
+    overflow: visible;
+}
